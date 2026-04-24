@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact &amp; Book — Doctor Telemedicine</title>
+<meta name="description" content="Get in touch or book a video consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-icon">⚕</span><span>Doctor</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Schedule</a>
+      <a href="doctors.html">Reviews</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Sign In</a>
+    <button class="menu-toggle" onclick="document.getElementById('mnav').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="mobile-nav" id="mnav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Schedule</a>
+    <a href="doctors.html">Reviews</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:8px">Book Appointment</a>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="blob1"></div><div class="blob2"></div>
+  <div class="container">
+    <p class="eyebrow">Contact</p>
+    <h1>Book your appointment</h1>
+    <p class="sub">Fill the form and click <em>Send</em>. Your request goes straight to our front desk.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <div class="info-card"><div class="icon-box">📍</div><div><h3>Visit us</h3><p>245 Wellness Ave<br>Boston, MA 02118</p></div></div>
+      <div class="info-card"><div class="icon-box">📞</div><div><h3>Call us</h3><p>+1 (555) 123-4567</p></div></div>
+      <div class="info-card"><div class="icon-box">✉</div><div><h3>Email</h3><p>communitybuilder2024@gmail.com</p></div></div>
+      <div class="info-card"><div class="icon-box">🕐</div><div><h3>Hours</h3><p>Mon–Fri 8:00–20:00<br>Sat 9:00–17:00</p></div></div>
+    </div>
+
+    <div class="form-card">
+      <h2>Request an appointment</h2>
+      <p class="sub">We'll email you a confirmation within a few minutes.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label>Full name *</label>
+            <input type="text" id="name" name="name" placeholder="John Carter" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label>Email *</label>
+            <input type="email" id="email" name="email" placeholder="hello@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label>Phone (with code)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 555 123 4567" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label>Department</label>
+            <select id="department" name="department">
+              <option>General Medicine</option>
+              <option>Cardiology</option>
+              <option>Neurology</option>
+              <option>Pediatrics</option>
+              <option>Orthopedics</option>
+              <option>Ophthalmology</option>
+              <option>Vaccinations</option>
+              <option>Lab &amp; Diagnostics</option>
+              <option>Emergency Care</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Message / Symptoms *</label>
+          <textarea id="message" name="message" rows="5" placeholder="Briefly describe what you'd like to discuss…" required></textarea>
+        </div>
+
+        <div id="errorMsg" class="error" style="display:none"></div>
+        <div id="successMsg" class="success" style="display:none"></div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" id="sendBtn" type="submit">✉ Send appointment request</button>
+        </div>
+        <p style="font-size:.75rem;text-align:center;margin-top:1rem;color:var(--muted)">
+          📧 Your request is delivered straight to our inbox. You will receive a confirmation by email.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo"><span class="logo-icon">⚕</span><span>Doctor</span></a>
+        <p>Compassionate, modern healthcare for every stage of life. Trusted specialists, honest care.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Our doctors</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Fri: 8:00 — 20:00</li>
+          <li>Saturday: 9:00 — 17:00</li>
+          <li>Sunday: Emergencies only</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li class="with-icon"><span class="ico">📍</span>245 Wellness Ave, Boston</li>
+          <li class="with-icon"><span class="ico">📞</span>+1 (555) 123-4567</li>
+          <li class="with-icon"><span class="ico">✉</span>communitybuilder2024@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">Build &amp; Develop by Besto Solutions</div>
+</footer>
+
+<script>
+  var TARGET_EMAIL = "communitybuilder2024@gmail.com";
+
+  function showError(msg) {
+    var b = document.getElementById('errorMsg');
+    b.textContent = '❌ ' + msg;
+    b.style.display = 'block';
+    setTimeout(function () { b.style.display = 'none'; }, 6000);
+  }
+  function showSuccess(msg) {
+    var b = document.getElementById('successMsg');
+    b.textContent = '✓ ' + msg;
+    b.style.display = 'block';
+
+    var pop = document.createElement('div');
+    pop.className = 'success-popup';
+    pop.textContent = '📧 ' + msg;
+    document.body.appendChild(pop);
+    setTimeout(function () { pop.remove(); }, 5000);
+  }
+
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var dept = document.getElementById('department').value;
+    var message = document.getElementById('message').value.trim();
+
+    if (!name || name.length < 2) return showError('Please enter your full name (minimum 2 characters).');
+    var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if (!emailRe.test(email)) return showError('Please enter a valid email address.');
+    if (!message || message.length < 10) return showError('Please describe your symptoms or reason (at least 10 characters).');
+
+    var btn = document.getElementById('sendBtn');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    var payload = {
+      _subject: 'New Appointment Request — ' + name + ' (' + dept + ')',
+      _template: 'table',
+      _captcha: 'false',
+      Name: name,
+      Email: email,
+      Phone: phone || '—',
+      Department: dept,
+      Message: message,
+      Source: 'Contact page'
+    };
+
+    fetch('https://formsubmit.co/ajax/' + TARGET_EMAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (res.ok) {
+          showSuccess('Your appointment request has been sent. Check your email for a confirmation.');
+          document.getElementById('contactForm').reset();
+        } else {
+          showError('Could not send right now. Please try again or call +1 (555) 123-4567.');
+        }
+      })
+      .catch(function () { showError('Network error. Please check your connection and try again.'); })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = '✉ Send appointment request';
+      });
+  });
+</script>
+
+</body>
+</html>

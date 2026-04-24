@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doctor — Take care of your body, telemedicine you can trust</title>
+<meta name="description" content="HIPAA-compliant encrypted video calls with trusted doctors. Schedule appointments, read patient stories, and get expert care from home.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-icon">⚕</span><span>Doctor</span></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="services.html">Work</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Schedule</a>
+      <a href="doctors.html">Reviews</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a href="contact.html" class="btn btn-primary">Sign In</a>
+    <button class="menu-toggle" onclick="document.getElementById('mnav').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="mobile-nav" id="mnav">
+    <a href="index.html" class="active">Home</a>
+    <a href="services.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Schedule</a>
+    <a href="doctors.html">Reviews</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html" class="btn btn-primary" style="margin-top:8px">Book Appointment</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-blob b1"></div><div class="hero-blob b2"></div>
+  <div class="container hero-grid">
+    <div>
+      <h1><span class="accent">Take care</span> Of your body and it will take care of you.</h1>
+      <p>Talk with a doctor using our highly secured HIPAA-compliant end-to-end encrypted video call.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-primary">Get Appointment</a>
+        <a href="services.html" class="btn btn-outline">Get Ready</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-ring"><div></div></div>
+      <img src="assets/hero-doctors.png" alt="Two trusted doctors ready to consult">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><h2>Why you should trust us?<br><span class="accent">Get know about us</span></h2></div>
+    <div class="grid grid-4">
+      <div class="card"><div class="icon-circle">🏆</div><h3>All Specialist</h3><p>Our doctors are certified pros covering 50+ specialties to match your needs.</p></div>
+      <div class="card"><div class="icon-circle">🔒</div><h3>Private &amp; Secure</h3><p>Highly secured HIPAA-compliant end-to-end encrypted video consultations.</p></div>
+      <div class="card"><div class="icon-circle">👥</div><h3>Million Customers</h3><p>Loved and trusted by 1M+ patients worldwide for honest, attentive care.</p></div>
+      <div class="card"><div class="icon-circle">🎧</div><h3>Chatbot Support</h3><p>Reach our team 24/7 through chat for any question, big or small.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== APPOINTMENT FORM ========== -->
+<section class="bg-soft" id="appointment">
+  <div class="container appt-grid">
+    <div><img src="assets/doctor-appointment.png" alt="Doctor ready for appointment"></div>
+
+    <div class="appt-card">
+      <h2>Make An Appointment</h2>
+      <p class="sub">Pick a department, a date, and a time slot — we'll confirm by email.</p>
+
+      <form class="appt-form" id="apptForm" novalidate>
+        <div class="row-2">
+          <div>
+            <label for="apt-name">Full name *</label>
+            <input type="text" id="apt-name" name="name" required placeholder="John Carter" autocomplete="name">
+          </div>
+          <div>
+            <label for="apt-email">Email *</label>
+            <input type="email" id="apt-email" name="email" required placeholder="hello@example.com" autocomplete="email">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="apt-phone">Phone</label>
+            <input type="tel" id="apt-phone" name="phone" placeholder="+1 555 123 4567" autocomplete="tel">
+          </div>
+          <div>
+            <label for="apt-dept">Department</label>
+            <select id="apt-dept" name="department">
+              <option>General Medicine</option>
+              <option>Cardiology</option>
+              <option>Neurology</option>
+              <option>Pediatrics</option>
+              <option>Orthopedics</option>
+              <option>Ophthalmology</option>
+              <option>Vaccinations</option>
+              <option>Lab &amp; Diagnostics</option>
+              <option>Emergency Care</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="apt-date">Preferred date *</label>
+            <input type="date" id="apt-date" name="date" required>
+          </div>
+          <div>
+            <label for="apt-type">Visit type</label>
+            <select id="apt-type" name="visit_type">
+              <option>Video consultation</option>
+              <option>In-clinic visit</option>
+              <option>Urgent / same-day</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label>Choose a time slot *</label>
+          <div class="slot-grid" id="slotGrid">
+            <button type="button" class="slot-chip" data-slot="08:00 AM">08:00 AM</button>
+            <button type="button" class="slot-chip" data-slot="09:00 AM">09:00 AM</button>
+            <button type="button" class="slot-chip" data-slot="10:00 AM">10:00 AM</button>
+            <button type="button" class="slot-chip" data-slot="11:00 AM">11:00 AM</button>
+            <button type="button" class="slot-chip" data-slot="12:00 PM">12:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="01:00 PM">01:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="02:00 PM">02:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="03:00 PM">03:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="04:00 PM">04:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="05:00 PM">05:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="06:00 PM">06:00 PM</button>
+            <button type="button" class="slot-chip" data-slot="07:00 PM">07:00 PM</button>
+          </div>
+          <input type="hidden" id="apt-slot" name="time_slot">
+        </div>
+
+        <div>
+          <label for="apt-notes">Reason for visit</label>
+          <textarea id="apt-notes" name="notes" rows="3" placeholder="Briefly describe your symptoms or what you'd like to discuss…"></textarea>
+        </div>
+
+        <div id="apptMsg" class="appt-msg" style="display:none"></div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="apptSubmit">Confirm Appointment</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ (working accordion + medical-clinic questions) ========== -->
+<section>
+  <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center" id="faq-grid">
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 style="font-size:34px;font-weight:700;letter-spacing:-.01em;margin:8px 0 24px">Frequently asked questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <div class="faq-q"><span class="q">How do I book an appointment with a doctor?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">You can book directly from the appointment form on this page — choose your department, pick a date and time slot, and click <em>Confirm Appointment</em>. We'll email you a confirmation within a few minutes. You can also call us at +1 (555) 123-4567 or use the contact page.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="q">Do you accept insurance and what does a visit cost?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">We accept most major insurance plans including Aetna, BlueCross BlueShield, Cigna, United Healthcare, and Medicare. For self-pay patients, a standard consultation starts at $75 and a specialist visit starts at $120. Call our front desk for a personalized estimate before your visit.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="q">What should I bring to my first appointment?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">Please bring a valid photo ID, your insurance card, a list of any current medications (with dosages), and any recent test results or imaging if you're being seen for an existing condition. New patients should arrive 15 minutes early to complete the intake forms.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="q">Do you offer video / telemedicine consultations?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">Yes — most of our specialties offer secure HIPAA-compliant video consultations. After booking, you'll receive a secure link to join your video visit. Telemedicine is great for follow-ups, prescription refills, lab result reviews, and minor concerns. Some conditions still require an in-person exam.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="q">Can I get a prescription refill without an in-person visit?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">Yes, refills for ongoing chronic conditions can typically be handled through a short telemedicine visit or a secure message in your patient portal. Controlled substances and certain medications require an in-person evaluation per state law.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q"><span class="q">What are your clinic hours and how do I reach you in an emergency?</span><span class="chev">⌄</span></div>
+          <div class="faq-a">Our clinic is open Monday–Friday 8:00 AM to 8:00 PM, and Saturday 9:00 AM to 5:00 PM. We're closed on Sundays except for emergencies. For a life-threatening emergency, please call 911 or go to your nearest emergency room. For after-hours urgent questions, call our 24/7 nurse line at +1 (555) 123-4567.</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="position:relative;display:grid;place-items:center">
+      <img src="assets/doctor-faq.png" alt="Doctor presenting answers" style="max-height:480px;width:auto">
+    </div>
+  </div>
+</section>
+
+<!-- ========== BLOG ========== -->
+<section class="bg-soft" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="section-head">
+      <h2>Latest News &amp; Blog</h2>
+      <p>At Health Grades, we take the guesswork out of finding the right doctors and care for you and your family.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="news-card">
+        <a href="blog-1.html"><img src="assets/news-1.jpg" alt="Peripheral Nerve Injuries COVID-19"></a>
+        <div class="body">
+          <span class="tag">Peripheral Nerve Injuries COVID-19</span>
+          <p>Remote medical care, screening and treatment without delay.</p>
+          <a href="blog-1.html" class="read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <a href="blog-2.html"><img src="assets/news-2.jpg" alt="Medical Myths News: epilepsy"></a>
+        <div class="body">
+          <span class="tag">Medical Myths News: epilepsy</span>
+          <p>What you need to know about modern epilepsy diagnostics.</p>
+          <a href="blog-2.html" class="read-more">Read More →</a>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <a href="blog-3.html"><img src="assets/news-3.jpg" alt="How to Feel More Energy Stack"></a>
+        <div class="body">
+          <span class="tag">How to Feel More Energy Stack</span>
+          <p>Simple daily habits that help boost energy levels naturally.</p>
+          <a href="blog-3.html" class="read-more">Read More →</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="blog-link-wrap">
+      <a href="blog.html" class="btn btn-outline">View all articles →</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head"><h2>Patients Feedback</h2></div>
+    <div class="grid grid-3">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"At Skilled Health, the team made me feel at ease. They explained everything clearly and answered all my questions kindly."</p>
+        <img src="assets/patient-1.jpg" alt="De Grandhomme">
+        <div class="name">De Grandhomme</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Smooth, professional, and caring service from booking to consultation. I felt heard from the very first minute."</p>
+        <img src="assets/patient-2.jpg" alt="Adam Smith">
+        <div class="name">Adam Smith</div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"Excellent video call experience with my doctor. Got my prescription within minutes — highly recommend."</p>
+        <img src="assets/patient-3.jpg" alt="Daniel Jenkin">
+        <div class="name">Daniel Jenkin</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Our Patients Story</h2>
+      <p>At Skilled Health, our patients know they can trust us with their care. Read their stories and join our family today.</p>
+      <a href="contact.html" class="btn">Book your consultation</a>
+    </div>
+  </div>
+</section>
+
+<style>@media(max-width:900px){#faq-grid{grid-template-columns:1fr !important}}</style>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo"><span class="logo-icon">⚕</span><span>Doctor</span></a>
+        <p>Compassionate, modern healthcare for every stage of life. Trusted specialists, honest care.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Our doctors</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <ul>
+          <li>Mon – Fri: 8:00 — 20:00</li>
+          <li>Saturday: 9:00 — 17:00</li>
+          <li>Sunday: Emergencies only</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li class="with-icon"><span class="ico">📍</span>245 Wellness Ave, Boston</li>
+          <li class="with-icon"><span class="ico">📞</span>+1 (555) 123-4567</li>
+          <li class="with-icon"><span class="ico">✉</span>communitybuilder2024@gmail.com</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">Build &amp; Develop by Besto Solutions</div>
+</footer>
+
+<script>
+  // ============================================
+  // 1) FAQ accordion
+  // ============================================
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.closest('.faq-item');
+      // close any other open item
+      document.querySelectorAll('.faq-item.open').forEach(function (other) {
+        if (other !== item) other.classList.remove('open');
+      });
+      item.classList.toggle('open');
+    });
+  });
+
+  // ============================================
+  // 2) Appointment form — time slot selection + submit to FormSubmit
+  // ============================================
+  var TARGET_EMAIL = "communitybuilder2024@gmail.com";
+
+  // Set min date to today and default to tomorrow
+  (function () {
+    var d = document.getElementById('apt-date');
+    if (!d) return;
+    var today = new Date();
+    var tomorrow = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+    function fmt(date) {
+      var m = String(date.getMonth() + 1).padStart(2, '0');
+      var day = String(date.getDate()).padStart(2, '0');
+      return date.getFullYear() + '-' + m + '-' + day;
+    }
+    d.min = fmt(today);
+    d.value = fmt(tomorrow);
+  })();
+
+  // Slot chips
+  var slotInput = document.getElementById('apt-slot');
+  document.querySelectorAll('#slotGrid .slot-chip').forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      document.querySelectorAll('#slotGrid .slot-chip').forEach(function (c) { c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      slotInput.value = chip.getAttribute('data-slot');
+    });
+  });
+
+  function showMsg(text, ok) {
+    var box = document.getElementById('apptMsg');
+    box.textContent = text;
+    box.className = 'appt-msg ' + (ok ? 'success' : 'error');
+    box.style.display = 'block';
+    if (ok) setTimeout(function () { box.style.display = 'none'; }, 8000);
+  }
+
+  document.getElementById('apptForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    var name = document.getElementById('apt-name').value.trim();
+    var email = document.getElementById('apt-email').value.trim();
+    var phone = document.getElementById('apt-phone').value.trim();
+    var dept = document.getElementById('apt-dept').value;
+    var date = document.getElementById('apt-date').value;
+    var visit = document.getElementById('apt-type').value;
+    var slot = document.getElementById('apt-slot').value;
+    var notes = document.getElementById('apt-notes').value.trim();
+
+    if (!name || name.length < 2) return showMsg('Please enter your full name.', false);
+    var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if (!emailRe.test(email)) return showMsg('Please enter a valid email address.', false);
+    if (!date) return showMsg('Please pick a preferred date.', false);
+    if (!slot) return showMsg('Please choose a time slot.', false);
+
+    var btn = document.getElementById('apptSubmit');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    var payload = {
+      _subject: 'New Appointment Request — ' + name + ' (' + dept + ')',
+      _template: 'table',
+      _captcha: 'false',
+      Name: name,
+      Email: email,
+      Phone: phone || '—',
+      Department: dept,
+      'Preferred Date': date,
+      'Time Slot': slot,
+      'Visit Type': visit,
+      'Reason for visit': notes || '—',
+      Source: 'Home page — Make An Appointment'
+    };
+
+    fetch('https://formsubmit.co/ajax/' + TARGET_EMAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (res.ok) {
+          showMsg('✓ Your appointment request has been sent. We will email you a confirmation shortly.', true);
+          document.getElementById('apptForm').reset();
+          document.querySelectorAll('#slotGrid .slot-chip').forEach(function (c) { c.classList.remove('selected'); });
+          slotInput.value = '';
+        } else {
+          showMsg('Could not send right now. Please try again or call +1 (555) 123-4567.', false);
+        }
+      })
+      .catch(function () {
+        showMsg('Network error. Please check your connection and try again.', false);
+      })
+      .finally(function () {
+        btn.disabled = false;
+        btn.textContent = 'Confirm Appointment';
+      });
+  });
+</script>
+
+</body>
+</html>
